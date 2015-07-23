@@ -1,4 +1,4 @@
-Since React is getting a lot of press these days, I figured I'd do a comparison of it vs Blocks.js. Here are the four examples they have on [their homepage](https://facebook.github.io/react/), but done in Blocks.js instead of React.
+Since React is getting a lot of press these days, I figured I'd do a comparison of it vs Blocks.js. Here are the four examples they have on [their homepage](https://facebook.github.io/react/), but done in Blocks.js instead of React. As you can see, they're all shorter (and easier to understand) than their React equivalent.
 
 #A Simple Component
 ```javascript
