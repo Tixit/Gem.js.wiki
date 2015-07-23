@@ -1,7 +1,7 @@
 Since React is getting a lot of press these days, I figured I'd do a comparison of it vs Blocks.js. Here are the four examples they have on [their homepage](https://facebook.github.io/react/), but done in Blocks.js instead of React.
 
 #A Simple Component
-```
+```javascript
 var HelloMessage = proto(Block, function() {
   this.name = HelloMessage'
   this.build = function(name) {
@@ -13,7 +13,7 @@ HelloMessage('John').attach(mountNode)
 ```
 
 #A Stateful Component
-```
+```javascript
 var Timer = proto(Block, function() {
   this.name = 'Timer'
   this.build = function(name) {
@@ -36,7 +36,7 @@ Timer().attach(mountNode)
 ```
 
 #An Application
-```
+```javascript
 var TodoApp = proto(Block, function() {
   this.name = 'TodoApp'
   this.build = function() {
@@ -71,7 +71,7 @@ TodoApp().attach()
 ```
 
 # A Component Using External Plugins
-```
+```javascript
 var MarkdownEditor = proto(Block, function() {
     this.name = 'MarkdownEditor'
     this.build = function() {
