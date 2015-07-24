@@ -56,15 +56,15 @@ var TodoApp = proto(Block, function() {
     this.add(Text('header', 'TODO'), this.list, this.input, input, button)
   }
   
-    this.updateButton = function() {
-        this.button.text = 'Add #'+this.number
-    }   
-    this.addItem = function(itemText) {
-        this.number++
-        this.updateButton()
-        this.addItem(this.input.val)
-        this.input.val = '' // reset val
-    } 
+  this.updateButton = function() {
+      this.button.text = 'Add #'+this.number
+  }   
+  this.addItem = function(itemText) {
+      this.number++
+      this.updateButton()
+      this.addItem(this.input.val)
+      this.input.val = '' // reset val
+  } 
 })
 
 TodoApp().attach()
