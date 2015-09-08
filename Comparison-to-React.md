@@ -3,7 +3,7 @@ Since React is getting a lot of press these days, I figured I'd do a comparison 
 #A Simple Component
 ```javascript
 var HelloMessage = proto(Block, function() {
-  this.name = HelloMessage'
+  this.name = 'HelloMessage'
   this.build = function(name) {
     this.add(Text("Hello "+name))
   }
