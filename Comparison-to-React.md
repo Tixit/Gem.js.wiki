@@ -1,8 +1,8 @@
-Since React is getting a lot of press these days, I figured I'd do a comparison of it vs Blocks.js. Here are the four examples they have on [their homepage](https://facebook.github.io/react/), but done in Blocks.js instead of React. As you can see, they're all shorter (and easier to understand) than their React equivalent.
+Since React is getting a lot of press these days, I figured I'd do a comparison of it vs Gem.js. Here are the four examples they have on [their homepage](https://facebook.github.io/react/), but done in Gem.js instead of React. As you can see, they're all shorter (and easier to understand) than their React equivalent.
 
 #A Simple Component
 ```javascript
-var HelloMessage = proto(Block, function() {
+var HelloMessage = proto(Gem, function() {
   this.name = 'HelloMessage'
   this.build = function(name) {
     this.add(Text("Hello "+name))
@@ -14,7 +14,7 @@ HelloMessage('John').attach(mountNode)
 
 #A Stateful Component
 ```javascript
-var Timer = proto(Block, function() {
+var Timer = proto(Gem, function() {
   this.name = 'Timer'
   this.build = function(name) {
     var time = 0
@@ -37,7 +37,7 @@ Timer().attach(mountNode)
 
 #An Application
 ```javascript
-var TodoApp = proto(Block, function() {
+var TodoApp = proto(Gem, function() {
   this.name = 'TodoApp'
   this.build = function() {
     this.number = 1
@@ -72,7 +72,7 @@ TodoApp().attach()
 
 # A Component Using External Plugins
 ```javascript
-var MarkdownEditor = proto(Block, function() {
+var MarkdownEditor = proto(Gem, function() {
     this.name = 'MarkdownEditor'
     this.build = function() {
         var input = TextArea(), output = Text()
